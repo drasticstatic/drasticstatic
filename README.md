@@ -46,6 +46,7 @@ Drawing from decades of previously serving and operating in the worlds of precis
 - 🕊️ **[Ethereal Offering](https://drasticstatic.github.io/gratitude-token-project_docs/)** — gratitude-centric DApp ecosystem featuring soulbound DIDs, ritual intelligence & ZK governance
 - 📊 **[Trading System](https://drasticstatic.github.io/trading-assistant-public-preview/)** — AI-integrated wealth warden, personal assistant, accountability coach, success manager & analyst
   - <small>⚙️ **[System Overview](https://github.com/drasticstatic/trading-assistant-public-preview/blob/main/setup/system-overview.md)** — 📚 **[Resources](https://drasticstatic.github.io/trading-assistant-public-preview/data/progression/resources.html)** — 📉 **[Auto-Levels Indicator Guide](https://drasticstatic.github.io/trading-assistant-public-preview/setup/auto-levels.pine_indicator-guide.html)** <sub><em>click </em> → [![TradingView](https://img.shields.io/badge/TradingView-2962FF?style=flat&logo=tradingview&logoColor=white)](https://www.tradingview.com/script/zgY5elbq-Auto-Levels-v2-23/) ← to add it to your charts</small></sub>
+  - <small>🧾 **[Copy-Trading Plan](https://drasticstatic.github.io/trading-assistant-public-preview/setup/copy-trading.html)** — 🛡️ **[Prop Firm Rules & Pre-Flight Checklist](https://drasticstatic.github.io/trading-assistant-public-preview/setup/prop-firm-rules.html)** — 🙏 **[Community & Thanks](https://drasticstatic.github.io/trading-assistant-public-preview/setup/community.html)** <sub>· <em>trading carries risk of loss; nothing here is advice</em></sub></small>
   - or check out the JavaScript version taking form: **[Fortuna's Perps Terminal](https://drasticstatic.github.io/trading-assistant-public-preview/data/progression/terminal/)** with **[Fortuna-Vision](https://github.com/drasticstatic/fortuna-vision-public-preview)** on the horizon!
 - 💹 **[DEX Arbitrage <sup>Bot</sup>](https://drasticstatic.github.io/trading-bot-arbitrage-public/)** *<sup>[decoupled]</sup>* — multi-chain MEV dashboard monitoring flash loan opportunities across liquidity pools
 - 🎓 **[DAppU Solidity Intensive](https://drasticstatic.github.io/solidity_intensive/)** — advanced EVM development cookbook for smart contract architecture & hardhat test suite
@@ -70,6 +71,11 @@ with real-time contribution telemetry
 - 🎁 **[TaylordWraps](https://drasticstatic.github.io/taylordwraps-nextjs-preview/)** — Taylor'd Wraps interactive bespoke showcase & web presence <sub> · <em>Shopify -+> Next.js sidecar</em></sub>
 - 🌟 **[RhebekahStar](https://drasticstatic.github.io/rhebekahstar-preview/)** — Pause, take a deep breath, and take a ride with Rhebe
 
+🏡 **Homes on GitHub** — a front door on GitHub for each community I help look after, set up as gifts and kept open to the people they serve:
+- 📈 **[Market Athlete](https://marketathlete.github.io/)** — the house of Erkan, who publishes as Market Athlete: a futures trader who streams live, a trading coach, and someone who trains <sub>· <em>trading carries risk of loss</em></sub>
+- 🎁 **[Taylor'd Wraps on GitHub](https://taylordwraps.github.io/)** — the shop in one line, a check-in for the crew, the reading room and procedures, and a van to paint for fun
+- 🌿 **[Wilson's Lawn Maintenance on GitHub](https://wilsonslawnmaintenance.github.io/)** — how to reach the business, a check-in for the crew, and what your lawn needs this month
+
 🤖 **Agent Workflows** — autonomous modular system orchestration bridging LLM reasoning with production-level execution:
   - 💼 **[Claude *Skills*](https://drasticstatic.github.io/trading-assistant-public-preview/setup/create-skill.marp.html)** — 🧱 **[Augment *Architecture*](https://drasticstatic.github.io/trading-assistant-public-preview/setup/AugmentArchitecture.html)** — 👽 **ElizaOS**
   - 🗂️ **[Decks & Skills *legend*](https://github.com/drasticstatic/.github/blob/main/decks/README.md)** — every lab and organisation Marp deck, where it lives, where it is served + public skill sets
@@ -80,9 +86,11 @@ with real-time contribution telemetry
   - 🐦 **[Littlebird Ambassador](https://drasticstatic.github.io/littlebird-ambassador-public-preview/)** — partnering the agent fleet with a Saas' always-on context collection solution
   - 🔥 **[A.L.E.X.A.N.D.R.I.N.A.](https://drasticstatic.github.io/alexandrina-public-preview/)** — general-purpose, cloud-native knowledge *engine* synced via Firecrawl MCP
   - 👾 **[A.L.E.X.](https://psychedelicsinrecovery.github.io/alex-desk-public/)** — PIR® Discord's *Oracle* and *Service Desk* bot based on Alexandrina
-  - 🦄 **[T.B.D.](coming-soon)** — Octagonal Religious Research Group's Discord & Telegram *Oracle*
+  - 🦄 **[X.A.N.D.E.R.](https://octagon-religious-research-group-org.github.io/xander-desk-public/)** — Octagonal Religious Research Group's *research helper* in Discord, answering from the group's own public pages with a link to every source
+  - ✨ **S.A.S.H.A.** — *coming soon*
 
 🛠️ **Hardened Utilities** — self-hosted specialized tools & private productivity scripts focused on structural security
+  - 🍃 **[Runbook Tray](https://drasticstatic.github.io/runbook-tray-public/)** — a small item in your Mac's menu bar that shows the checks you choose and keeps your own buttons one click away. No account; nothing sent anywhere. <sub>[the public repository](https://github.com/drasticstatic/runbook-tray-public)</sub>
 
 🌐 **Public Scaffolding** — providing curated educational guides, resources & accessible surfaces for onboarding others:
   - 📋 **[Templates](https://github.com/drasticstatic/my-template)** &nbsp;&nbsp;·&nbsp;&nbsp; 🤔 **[How-To....md](https://github.com/drasticstatic/drasticstatic/)** &nbsp;&nbsp;·&nbsp;&nbsp; 🪬 &nbsp;&nbsp;·&nbsp;&nbsp; **[Dev Recruitment Safeguards](https://drasticstatic.github.io/dev-recruitment-safeguards/)** 🚦
