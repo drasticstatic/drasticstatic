@@ -76,6 +76,21 @@ with real-time contribution telemetry
 - 🎁 **[Taylor'd Wraps on GitHub](https://taylordwraps.github.io/)** — the shop in one line, a check-in for the crew, the reading room and procedures, and a van to paint for fun
 - 🌿 **[Wilson's Lawn Maintenance on GitHub](https://wilsonslawnmaintenance.github.io/)** — how to reach the business, a check-in for the crew, and what your lawn needs this month
 
+🧪 **Labs** — where each home is explored before it goes public (the labs themselves are private; a link means something built there is public today):
+- 🐝 **dpnelson-lab** — a coaching practice's site, rebuilt · **[preview](https://drasticstatic.github.io/dpnelson-public-preview/)**
+- 🪶 **findyourfeathers-lab** — the FindYourFeathers site build · **[preview](https://drasticstatic.github.io/findyourfeathers-public-preview/)**
+- 📈 **MarketAthlete-lab** — the Market Athlete house and its record of changes · **[the house](https://marketathlete.github.io/)**
+- 🌿 **O-R-G-lab** — Octagon Religious-Research Group's front door, library and X.A.N.D.E.R. · **[ORG on GitHub](https://octagon-religious-research-group-org.github.io/)**
+- 🍄 **pir-lab** — Psychedelics In Recovery's sites, helpdesks and A.L.E.X. · **[PIR on GitHub](https://psychedelicsinrecovery.github.io/)**
+- 🛖 **psanctuary-lab** — Psanctuary's front door and library · **[Psanctuary on GitHub](https://psanctuary.github.io/)**
+- ⛪ **psanctuarychurch-lab** — an older grouping of spare clones for the Psanctuary Church · **[the Church on GitHub](https://psanctuarychurch.github.io/)**
+- 🌟 **RhebekahStar-lab** — the RhebekahStar site build · **[preview](https://drasticstatic.github.io/rhebekahstar-preview/)**
+- 🎁 **taylordwraps-lab** — the Taylor'd Wraps showcase, the Carport and the Car Show · **[preview](https://drasticstatic.github.io/taylordwraps-nextjs-preview/)**
+- 🕊️ **the-holy-earth-foundation-lab** — The Holy Earth Foundation's retreats portal and artist's site · **[retreats](https://drasticstatic.github.io/iamoneself-public-preview/)** · **[David Amaringo](https://drasticstatic.github.io/david-amaringo-public-preview/)**
+- 🌱 **wilson-lawn-ai-assist-lab** — Wilson's Lawn Maintenance's assistant and site · **[preview](https://drasticstatic.github.io/wilson-lawn-ai-assist-public/)**
+- 📻 **TMadeAlex-lab** — the TMade Alex home on GitHub, built as a gift
+- ⚙️ **BelMed-lab** — contract design and machining work
+
 🤖 **Agent Workflows** — autonomous modular system orchestration bridging LLM reasoning with production-level execution:
   - 💼 **[Claude *Skills*](https://drasticstatic.github.io/trading-assistant-public-preview/setup/create-skill.marp.html)** — 🧱 **[Augment *Architecture*](https://drasticstatic.github.io/trading-assistant-public-preview/setup/AugmentArchitecture.html)** — 👽 **ElizaOS**
   - 🗂️ **[Decks & Skills *legend*](https://github.com/drasticstatic/.github/blob/main/decks/README.md)** — every lab and organisation Marp deck, where it lives, where it is served + public skill sets
@@ -86,7 +101,7 @@ with real-time contribution telemetry
   - 🐦 **[Littlebird Ambassador](https://drasticstatic.github.io/littlebird-ambassador-public-preview/)** — partnering the agent fleet with a Saas' always-on context collection solution
   - 🔥 **[A.L.E.X.A.N.D.R.I.N.A.](https://drasticstatic.github.io/alexandrina-public-preview/)** — general-purpose, cloud-native knowledge *engine* synced via Firecrawl MCP
   - 👾 **[A.L.E.X.](https://psychedelicsinrecovery.github.io/alex-desk-public/)** — PIR® Discord's *Oracle* and *Service Desk* bot based on Alexandrina
-  - 🦄 **[X.A.N.D.E.R.](https://octagon-religious-research-group-org.github.io/xander-desk-public/)** — Octagonal Religious Research Group's *research helper* in Discord, answering from the group's own public pages with a link to every source
+  - 🦄 **[X.A.N.D.E.R.](https://octagon-religious-research-group-org.github.io/xander-desk-public/)** — Octagonal Religious Research Group's *research helper* in Discord, answering from the group's own public pages with a link to every source <sub>· <em>coming: the first helper to bridge Discord and Telegram chats, so a message sent in one is mirrored in the other</em></sub>
   - ✨ **S.A.S.H.A.** — *coming soon*
 
 🛠️ **Hardened Utilities** — self-hosted specialized tools & private productivity scripts focused on structural security
