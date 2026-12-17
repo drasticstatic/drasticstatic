@@ -8,6 +8,8 @@
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1400&color=72E7FF&center=true&vCenter=true&width=520&lines=Blockchain+Developer+%7C+Web3+%26+FullStack+Engineer;Sacred+Systems+Architect+%7C+Ordained+Minister;AI+Agent+Builder+%7C+Claude+%2C+Augment+%2C+ElizaOS%E2%80%A6;Futures+Trader+%7C+Crypto+%26+DeFi+Enthusiast;CNC+%7C+Precision+Manufacturing+%26+Programming)](https://git.io/typing-svg)
 
+[![Calendar: every home's gatherings, in one view](https://img.shields.io/badge/Calendar-every_home%E2%80%99s_gatherings-800020?style=for-the-badge&logo=googlecalendar&logoColor=white)](https://drasticstatic.github.io/calendar/)
+
 [![Sponsor ❤](https://img.shields.io/badge/Sponsor_%E2%9D%A4-FF5BBD?style=flat&logo=githubsponsors&logoColor=FF0000)](https://github.com/sponsors/drasticstatic)
 &nbsp;
 [![Visitors](https://hits.sh/github.com/drasticstatic.svg?style=flat&color=72e7ff&label=Views&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjxwYXRoIGQ9Ik0yIDEyczMtNyAxMC03IDEwIDcgMTAgNy0zIDctMTAgNy0xMC03LTEwLTdaIi8+PGNpcmNsZSBjeD0iMTIiIGN5PSIxMiIgcj0iMyIvPjwvc3ZnPg==)](https://github.com/drasticstatic)
