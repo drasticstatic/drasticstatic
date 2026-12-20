@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="1024" height="1024" role="img" aria-labelledby="t d">
+  <title id="t">A placeholder sign for Find Your Feathers: one feather, for dark grounds</title>
+  <desc id="d">A placeholder, not Heather's logo. One feather drawn by a helper on 8 December 2026: two vanes in plum and a light plum from this home's plum tone, split where a feather parts, on a gold shaft. It claims nothing and waits for Heather's yes.</desc>
+  <g transform="rotate(40 50 50)">
+    <path d="M49.5 8C44 16 39.5 28 39 40C38.6 44 38.8 46 39.2 48L45.2 51L40 53.2C40.6 57 41.4 60 42.2 62L47.2 64.6L43.6 66.2C45.4 70 48 73 51.3 76C51.9 55 51.3 30 49.5 8Z" fill="#8c6aa0"/>
+    <path d="M49.5 8C55 15 58.5 25 59.5 36L53.6 44.4L59.6 46.6C59.6 57 56.5 67 51.4 74C51.9 55 51.3 30 49.5 8Z" fill="#cfb0e0"/>
+    <path d="M49.6 9C51.5 35 52 60 50.2 93" fill="none" stroke="#aa8458" stroke-width="1.6" stroke-linecap="round"/>
+  </g>
+</svg>
