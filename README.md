@@ -31,9 +31,9 @@
 
 ## <img src="assets/icons/compass.svg" width="24" height="24" alt=""> TL;DR
 
-1. <img src="assets/icons/user-round.svg" width="16" height="16" alt=""> **What this is.** Christopher Stephen Wilson's public GitHub profile
-2. <img src="assets/icons/users-round.svg" width="16" height="16" alt=""> **Who it is for.** Anyone curious about the work.
-3. <img src="assets/icons/footprints.svg" width="16" height="16" alt=""> **Do this first.** Open [the portfolio and resume](https://drasticstatic.github.io), or read on for what is live.
+1. <img src="assets/icons/user-round.svg" width="16" height="16" alt=""> **What this is.** Christopher Stephen Wilson's public GitHub profile 🫆
+2. <img src="assets/icons/users-round.svg" width="16" height="16" alt=""> **Who it is for.** Anyone curious about the work 👁️‍🗨️
+3. <img src="assets/icons/footprints.svg" width="16" height="16" alt=""> **Do this first.** Open [the portfolio and resume](https://drasticstatic.github.io), or read on for what is live:
 
 ---
 <div align="center">
@@ -58,45 +58,53 @@ with real-time contribution telemetry
   - 🖼️ **[NFT Punks](https://drasticstatic.github.io/nft_dappu-punks/)** — ERC721 minting engine with on-chain metadata schemas and IPFS-facilitated gallery rendering
     - <small>**Ethereal Offering <sup>POC</sup> &nbsp; → &nbsp; 🏛️ **[<sub>EO</sub>DAO](https://drasticstatic.github.io/gratitude-token-project_testPublish_2026-01-05/governance)** &nbsp;—&nbsp; 💰 [<sub>EO</sub>Donate](https://drasticstatic.github.io/gratitude-token-project_testPublish_2026-01-05/donate)** &nbsp;**—**&nbsp; 🔄 **[<sub>EO</sub>Swap](https://drasticstatic.github.io/gratitude-token-project_testPublish_2026-01-05/swap)** &nbsp;**—**&nbsp; 🧬 **[<sub>EO</sub>NFT](https://drasticstatic.github.io/gratitude-token-project_testPublish_2026-01-05/cross-breeding)**</small>
 
-🚧 **Development Sandboxes** 👷 companion experiments for other sites I help manage:
-- 📰 **[PIR® De Vine News](https://drasticstatic.github.io/pir-devine-news-public/dashboard/)** — Psychedelics in Recovery™ fellowship's newsletter committee's digital submission hub<sub> · 🧪 pir-lab: PIR's sites, helpdesks and A.L.E.X.</sub>
-  - Featuring: &nbsp; 💭 **[Inner Voice Agent](https://drasticstatic.github.io/pir-devine-news-public/dashboard/submit-agent.html)** <small>← assistant</small> &nbsp;&nbsp;**+**&nbsp;&nbsp; 🧑🏽‍💻 **[Admin Agent Dashboard](https://drasticstatic.github.io/pir-devine-news-public/dashboard/admin.html)** <small>← developer</small><sub> · <em>Wordpress -+> HTML</em></sub>
-- 😇 **[IAmOneSelf](https://drasticstatic.github.io/iamoneself-public-preview/)** 🦅 The Holy Earth Foundation's retreat learning portal<sub> · <em>Wix -+> Next.js</em> · 🧪 the-holy-earth-foundation-lab</sub>
-  - Featuring: &nbsp; 🔍 **[Static Search Engine](https://drasticstatic.github.io/iamoneself-public-preview/404)** <sub>← [![PageFind](https://img.shields.io/badge/powered%20by-PageFind-76b900)](https://github.com/CloudCannon/pagefind)</sub>
-  + global, agentic, guided FAQ deep-link search, intake collection, and admin</small>
-- 🎨 **[David Amaringo](https://drasticstatic.github.io/david-amaringo-public-preview/)** — Promoting web3-ready crowdfunding publicity · Neo-Amazónico visionary artist & ChaiconiBari teacher<sub> · 🧪 the-holy-earth-foundation-lab</sub>
-- 🌿 **[Wilson Lawn AI](https://drasticstatic.github.io/wilson-lawn-ai-assist-public/)** — AI-powered, voice-enabled RAG lawn care assistant<sub> · <em>Vite, shadcn/ui & ElevenLabs</em> · 🧪 wilson-lawn-ai-assist-lab</sub>
-  - Original idea: &nbsp; ⏫ **[GoHighLevel - *Concept*](https://app.gohighlevel.com/v2/preview/4eNJavgKGMm6OpZoVw7k)** <sub>← [preview]</sub> &nbsp;&nbsp;**+**&nbsp;&nbsp; Migration: 💖 **[Loveable - *Rendition*](https://preview--wilson-lawn-ai-assist.lovable.app/)** <sub>← [preview]</sub>
-- 🫴🏼 **[DPNelson](https://github.com/drasticstatic/dpnelson-public-preview)** — Douglas Nelson's IFS (Internal Family Systems) coaching practice<sub> · <em>Wordpress -+> Vite</em> · 🧪 dpnelson-lab</sub>
-- 🪶 **[FindYourFeathers](https://drasticstatic.github.io/findyourfeathers-public-preview/)** — Heather Randolph's Metaphysical Holistic Healing Practice<sub> · <em>Wix -+> Next.js</em> · 🧪 findyourfeathers-lab</sub>
-- 🎁 **[TaylordWraps](https://drasticstatic.github.io/taylordwraps-nextjs-preview/)** — Taylor'd Wraps interactive bespoke showcase & web presence <sub> · <em>Shopify -+> Next.js sidecar</em> · 🧪 taylordwraps-lab: the showcase, the Carport and the Car Show</sub>
-- 🌟 **[RhebekahStar](https://drasticstatic.github.io/rhebekahstar-preview/)** — Pause, take a deep breath, and take a ride with Rhebe<sub> · 🧪 RhebekahStar-lab</sub>
-- 🧪 **Labs** — where each home is explored before it goes public (the labs themselves are private; a link means something built there is public today):
-  - 📈 **MarketAthlete-lab** — the Market Athlete house and its record of changes · **[the house](https://marketathlete.github.io/)**
-  - 🌿 **O-R-G-lab** — ORG's front door, library and X.A.N.D.E.R. · **[ORG on GitHub](https://octagon-religious-research-group-org.github.io/)**
-  - 🛖 **psanctuary-lab** — Psanctuary's front door and library · **[Psanctuary on GitHub](https://psanctuary.github.io/)**
-  - ⛪ **psanctuarychurch-lab** — an older grouping of spare clones for the Psanctuary Church · **[the Church on GitHub](https://psanctuarychurch.github.io/)**
-  - 📻 **TMadeAlex-lab** — the TMade Alex home on GitHub, built as a gift · **[TMade Alex on GitHub](https://tmadealex.github.io/)**
-  - 🌄 **EntheoCommunity-lab** — Entheo Community's home on GitHub · **[Entheo Community on GitHub](https://entheocommunity.github.io/)**
-  - ⚙️ **BelMed-lab** — contract design and machining work
-  - <sub>The labs behind the sandboxes above are named beside each one.</sub>
-
 🏡 **Homes on GitHub** — 🚪 Front doors for each community looked after, set up as gifts and kept open to the people they serve:
++ 🧪 **Drasticstatic-Labs** — where each home was explored before it goes public (the labs themselves are private)
 
+<div align="center">
 [![Calendar: every home's gatherings, in one view](assets/badges/calendar.svg)](https://drasticstatic.github.io/calendar/)
+</div>
 
 - <img src="assets/homes/market-athlete.svg" width="20" height="20" alt=""> **[Market Athlete](https://marketathlete.github.io/)** — the house of Erkan, who publishes as Market Athlete: a futures trader who streams live, a trading coach, and someone who trains <sub>· <em>trading carries risk of loss</em></sub>
+  - 📈 **MarketAthlete™-lab** — 
 - <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/drasticstatic/drasticstatic/main/assets/homes/tmade-alex-on-dark.svg"><img src="https://raw.githubusercontent.com/drasticstatic/drasticstatic/main/assets/homes/tmade-alex-on-light.svg" width="20" height="20" alt=""></picture> **[TMade Alex](https://tmadealex.github.io/)** — futures trader, streamer and host of TMade <sub>· <em>trading carries risk of loss</em></sub>
+  - 📻 **TMadeAlex-lab** — the TMade Alex home on GitHub, built as a gift
 - <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/drasticstatic/drasticstatic/main/assets/homes/rhebekahstar-night.svg"><img src="https://raw.githubusercontent.com/drasticstatic/drasticstatic/main/assets/homes/rhebekahstar-daybreak.svg" width="20" height="20" alt=""></picture> **[Rhebekah Star](https://rhebekahstar.github.io/)** — a place being kept for Rhebe. A ride is on its way.
+  - 🌟 **[RhebekahStar-lab](https://drasticstatic.github.io/rhebekahstar-preview/)** — Pause, take a deep breath, and take a ride with Rhebe<sub> · 
 - <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/drasticstatic/drasticstatic/main/assets/homes/find-your-feathers-on-dark.svg"><img src="https://raw.githubusercontent.com/drasticstatic/drasticstatic/main/assets/homes/find-your-feathers-on-light.svg" width="20" height="20" alt=""></picture> **[Find Your Feathers](https://findyourfeathers.github.io/)** — a place being kept for Heather. A foundation, and nothing more yet.
+  - 🪶 **[FindYourFeathers](https://drasticstatic.github.io/findyourfeathers-public-preview/)** — Heather Randolph's Metaphysical Holistic Healing Practice<sub> · <em>Wix -+> Next.js</em> · 🧪 findyourfeathers-lab</sub>
 - <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/drasticstatic/drasticstatic/main/assets/homes/pir-white.png"><img src="https://raw.githubusercontent.com/drasticstatic/drasticstatic/main/assets/homes/pir-navy.png" width="20" height="20" alt=""></picture> **[PIR® — Psychedelics In Recovery™](https://psychedelicsinrecovery.github.io/)** — where PIR works in the open: websites, A.L.E.X. and the helpdesks, the changelog and library, brand assets, and how to lend a hand
+  - 🚧 📰 **PIR®-lab** — **[PIR® De Vine News](https://drasticstatic.github.io/pir-devine-news-public/dashboard/)** — Psychedelics in Recovery™ fellowship's newsletter committee's digital submission hub
+    - Featuring: &nbsp; 💭 **[Inner Voice Agent](https://drasticstatic.github.io/pir-devine-news-public/dashboard/submit-agent.html)** <small>← assistant</small> &nbsp;&nbsp;**+**&nbsp;&nbsp; 🧑🏽‍💻 **[Admin Agent Dashboard](https://drasticstatic.github.io/pir-devine-news-public/dashboard/admin.html)** <small>← developer</small><sub> · <em>Wordpress -+> HTML</em></sub>
+
 - <img src="assets/homes/the-holy-earth-foundation.png" width="20" height="20" alt=""> **[The Holy Earth Foundation](https://theholyearthfoundation.github.io/)** — *“I am one Self, united with my Creator”*: Plants & Miracles, bridging A Course in Miracles with plant medicine traditions
-- <img src="assets/homes/org.png" width="20" height="20" alt=""> **[ORG](https://octagon-religious-research-group-org.github.io/)** — where science and spirituality meet: nine doors into orgspirituality.org, ORG's changelog, library and ledger, a map of everything, and ways to give
+  - 🏕️ **[Retreats.IAmOneSelf](https://retreats.iamoneself.com)** 
+  - 🚧😇 **[IAmOneSelf](https://drasticstatic.github.io/iamoneself-public-preview/)** 🦅 The Holy Earth Foundation's retreat learning portal<sub> · <em>Wix -+> Next.js</em> · 🧪 the-holy-earth-foundation-lab</sub>
+    - Featuring: &nbsp; 🔍 **[Static Search Engine](https://drasticstatic.github.io/iamoneself-public-preview/404)** <sub>← [![PageFind](https://img.shields.io/badge/powered%20by-PageFind-76b900)](https://github.com/CloudCannon/pagefind)</sub>
+    + global, agentic, guided FAQ deep-link search, intake collection, and admin</small>
+  - 🧑‍🎨 **[David Amaringo](https://david.iamoneself.com)** — Promoting web3-ready crowdfunding publicity · Neo-Amazónico visionary artist & ChaiconiBari teacher
+  - 🚧🎨 **[David Amaringo-lab](https://drasticstatic.github.io/david-amaringo-public-preview/)**
+
+- <img src="assets/homes/org.png" width="20" height="20" alt=""> **[ORG](https://octagon-religious-research-group-org.github.io/)** — where science and spirituality meet: nine doors into orgspirituality.org, ORG's changelog, library and ledger, a map of everything, ways to give, and X.A.N.D.E.R.
+  - 🚧🥼 **ORG-lab** — **[Dapp Preview](https://drasticstatic.github.io/O-R-G-dapp-public-preview/)** · **[Changelog](https://drasticstatic.github.io/O-R-G-astro-public/)**
 - <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/drasticstatic/drasticstatic/main/assets/homes/psanctuary-on-dark.svg"><img src="https://raw.githubusercontent.com/drasticstatic/drasticstatic/main/assets/homes/psanctuary-on-light.svg" width="20" height="20" alt=""></picture> **[Psanctuary](https://psanctuary.github.io/)** — the playful, decentralized side on GitHub: how a decentralized church can work, a public changelog, a library, a map, a way to give, and a pledge of support
+  - 🚧🛖 **Psanctuary-lab** —  · **[]()**
 - <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/drasticstatic/drasticstatic/main/assets/homes/psanctuary-church-on-dark.svg"><img src="https://raw.githubusercontent.com/drasticstatic/drasticstatic/main/assets/homes/psanctuary-church-on-light.svg" width="20" height="20" alt=""></picture> **[Psanctuary Church](https://psanctuarychurch.github.io/)** — the official home on GitHub: an entry portal, a public changelog, a library of how things are built, a map, and a way to give
+  - 🚧⛪ **Psanctuary Church-lab** — an older grouping of spare clones for the Psanctuary Church · **[]()**
 - <img src="assets/homes/entheo-community.png" width="20" height="20" alt=""> **[Entheo Community](https://entheocommunity.github.io/)** — a nationwide fellowship of individuals for whom entheogens and nature immersion are part of a spiritual way of life; its own home is [entheo.community](https://www.entheo.community/)
+  - 🚧🌄 **EntheoCommunity-lab** — · **[]()**
 - <img src="assets/homes/taylord-wraps.svg" width="20" height="20" alt=""> **[Taylor'd Wraps on GitHub](https://taylordwraps.github.io/)** — the shop in one line, a check-in for the crew, the reading room and procedures, and a van to paint for fun
+  - 🚧🎁 **[TaylordWraps](https://drasticstatic.github.io/taylordwraps-nextjs-preview/)** — Taylor'd Wraps interactive bespoke showcase & web presence <sub> · <em>Shopify -+> Next.js sidecar</em> · 🧪 taylordwraps-lab: the showcase, the Carport and the Car Show</sub>
 - <img src="assets/homes/wilsons-lawn.svg" width="20" height="20" alt=""> **[Wilson's Lawn Maintenance on GitHub](https://wilsonslawnmaintenance.github.io/)** — how to reach the business, a check-in for the crew, and what your lawn needs this month
+  - 🚧🌿 **[Wilson Lawn AI](https://drasticstatic.github.io/wilson-lawn-ai-assist-public/)** — AI-powered, voice-enabled RAG lawn care assistant<sub> · <em>Vite, shadcn/ui & ElevenLabs</em> · 🧪 wilson-lawn-ai-assist-lab</sub>
+  - Original idea: &nbsp; ⏫ **[GoHighLevel - *Concept*](https://app.gohighlevel.com/v2/preview/4eNJavgKGMm6OpZoVw7k)** <sub>← [preview]</sub> &nbsp;&nbsp;**+**&nbsp;&nbsp; Migration: 💖 **[Loveable - *Rendition*](https://preview--wilson-lawn-ai-assist.lovable.app/)** <sub>← [preview]</sub>
+- <img src="assets/homes/the-entheos-project.png" width="20" height="20" alt=""> **[The Entheos Community](https://entheocommunity.github.io/)** — ; its own home is [theentheosproject.com](https://www.theentheosproject.com/)
+  - 🚧🔬 **TheEntheosProject-lab** — BGD's home on GitHub · **[Entheo Community on GitHub](https://entheocommunity.github.io/)**
+  - 🚧⚙️ **CADCAM-lab** — contract design and machining work
+  - 💉
+
+🧑‍🔬 **Development Sandboxes** 👷 companion experiments:
+- 🫴🏼 **[DPNelson](https://github.com/drasticstatic/dpnelson-public-preview)** — Douglas Nelson's IFS (Internal Family Systems) coaching practice<sub> · <em>Wordpress -+> Vite</em> · 🧪 dpnelson-lab</sub>
 
 🤖 **Agent Workflows** — autonomous modular system orchestration bridging LLM reasoning with production-level execution:
   - 💼 **[Claude *Skills*](https://drasticstatic.github.io/trading-assistant-public-preview/setup/create-skill.marp.html)** — 🧱 **[Augment *Architecture*](https://drasticstatic.github.io/trading-assistant-public-preview/setup/AugmentArchitecture.html)** — 👽 **ElizaOS**
@@ -112,12 +120,12 @@ with real-time contribution telemetry
   - ✨ **S.A.S.H.A.** — *coming soon*
   - 🪷 **L.E.X.I.** — *coming soon*
 
-🛠️ **Hardened Utilities** — self-hosted specialized tools & private productivity scripts focused on structural security
-  - 🍃 **[Runbook Tray](https://drasticstatic.github.io/runbook-tray-public/)** — a small item in your Mac's menu bar that shows the checks you choose and keeps your own buttons one click away. No account; nothing sent anywhere. <sub>[the public repository](https://github.com/drasticstatic/runbook-tray-public)</sub>
+🛠️ **Hardened Utilities** — self-hosted specialized tools & private productivity scripts focused on structural security:
+  - 🩺 **[Runbook Tray](https://drasticstatic.github.io/runbook-tray-public/)** — a small item in your Mac's menu bar that shows the checks you choose and keeps your own buttons one click away. No account; nothing sent anywhere. <sub>[the public repository](https://github.com/drasticstatic/runbook-tray-public)</sub> 🍃
 
 🌐 **Public Scaffolding** — providing curated educational guides, resources & accessible surfaces for onboarding others:
   - 📋 **[Templates](https://github.com/drasticstatic/my-template)** &nbsp;&nbsp;·&nbsp;&nbsp; 🤔 **[How-To....md](https://github.com/drasticstatic/drasticstatic/)** &nbsp;&nbsp;·&nbsp;&nbsp; 🪬 &nbsp;&nbsp;·&nbsp;&nbsp; **[Dev Recruitment Safeguards](https://drasticstatic.github.io/dev-recruitment-safeguards/)** 🚦
-  - 🙈 **[How to publish a private doc as a masked public copy](how-to-publish-a-PRIVATE-doc-as-a-masked-PUBLIC-copy.md)**
+  - 🙈 **[How to publish a private doc as a masked public copy](how-to-publish-a-PRIVATE-doc-as-a-masked-PUBLIC-copy.md)** 💉
 
 <div align="center">
   <br/>
