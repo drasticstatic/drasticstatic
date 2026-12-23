@@ -81,7 +81,7 @@ with real-time contribution telemetry
   - ⚙️ **BelMed-lab** — contract design and machining work
   - <sub>The labs behind the sandboxes above are named beside each one.</sub>
 
-🏡 **Homes on GitHub** — a front door on GitHub for each community I help look after, set up as gifts and kept open to the people they serve:
+🏡 **Homes on GitHub** — 🚪 Front doors for each community looked after, set up as gifts and kept open to the people they serve:
 
 [![Calendar: every home's gatherings, in one view](assets/badges/calendar.svg)](https://drasticstatic.github.io/calendar/)
 
