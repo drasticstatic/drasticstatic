@@ -49,7 +49,7 @@ Drawing from decades of previously serving and operating in the worlds of precis
   - or check out the JavaScript version taking form: **[Fortuna's Perps Terminal](https://drasticstatic.github.io/trading-assistant-public-preview/data/progression/terminal/)** with **[Fortuna-Vision](https://github.com/drasticstatic/fortuna-vision-public-preview)** on the horizon!
   - <small>🔀 **[Copy-Trading Plan](https://drasticstatic.github.io/trading-assistant-public-preview/setup/copy-trading.html)** — ✈️ **[PropFirm Rules & Pre-Flight Checklist](https://drasticstatic.github.io/trading-assistant-public-preview/setup/prop-firm-rules.html)** — 🙏 **[Community & Thanks](https://drasticstatic.github.io/trading-assistant-public-preview/setup/community.html)** <sub>· <em>trading carries risk of loss; nothing here is advice</em></sub></small>
 
-- 💹 **[DEX Arbitrage <sup>Bot</sup>](https://drasticstatic.github.io/trading-bot-arbitrage-public/)** *<sup>[decoupled]</sup>* — multi-chain MEV dashboard monitoring flash loan opportunities across liquidity pools
+- 💹 **[DEX Arbitrage Bot](https://drasticstatic.github.io/trading-bot-arbitrage-public/)** *<sup>[decoupled]</sup>* — multi-chain MEV dashboard monitoring flash loan opportunities across liquidity pools
 - 🎓 **[DAppU Solidity Intensive](https://drasticstatic.github.io/solidity_intensive/)** — advanced EVM development cookbook for smart contract architecture & hardhat test suite
   - 💰 **[Token Crowdsale](https://drasticstatic.github.io/crowdsale/)** — ERC20 secure smart contract live contribution interface
 with real-time contribution telemetry
