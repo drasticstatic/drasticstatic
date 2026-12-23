@@ -1,7 +1,7 @@
 # Where each home's mark comes from
 
 These small marks sit beside each home's name under "Homes on GitHub" in this profile's `README.md`, shown at
-20 px. Each is a web-size copy of a file that home already ships in its own public repository; none was redrawn
+28 px. Each is a web-size copy of a file that home already ships in its own public repository; none was redrawn
 or recoloured here. **All rights stay with each home.** They are outside this repository's licence: to use one
 anywhere else, ask that home.
 
@@ -26,6 +26,7 @@ that matches the reader's GitHub theme.
 | Psanctuary Church | `psanctuary-church-on-light.svg` | `psanctuarychurch/brand-assets` · `logos/clear/spore-print-gold-clear-on-light.svg` | `028cafc` | 2026-12-20 |
 | Psanctuary Church | `psanctuary-church-on-dark.svg` | `psanctuarychurch/brand-assets` · `logos/clear/spore-print-gold-clear-on-dark.svg` | `028cafc` | 2026-12-20 |
 | Entheo Community | `entheo-community.png` | `EntheoCommunity/brand-assets` · `logo/entheo-community-mark-1671.png`, made 64 px wide here (size only) | `0fa535c` | 2026-12-20 |
+| The Entheos Project | `the-entheos-project.svg` | `theentheosproject/brand-assets` · `logo/the-entheos-project-favicon.svg` (the browser-tab mark of its own site, <https://theentheosproject.com/>) | `1b59c59` | 2026-12-23 |
 | Taylor'd Wraps | `taylord-wraps.svg` | `taylordwraps/taylordwraps.github.io` · `assets/favicon.svg` (the site's own browser-tab mark; the logo in `brand-assets` is a script wordmark that cannot be read at 20 px) | `ad24d39` | 2026-12-20 |
 | Wilson's Lawn Maintenance | `wilsons-lawn.svg` | `WILSONSLAWNMAINTENANCE/wilsonslawnmaintenance.github.io` · `assets/favicon.svg` (the site's own browser-tab mark; the crest in `brand-assets` carries lettering that cannot be read at 20 px) | `e187006` | 2026-12-20 |
 
