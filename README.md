@@ -34,6 +34,7 @@
 1. <img src="assets/icons/user-round.svg" width="16" height="16" alt=""> **What this is.** Christopher Stephen Wilson's public GitHub profile 🫆
 2. <img src="assets/icons/users-round.svg" width="16" height="16" alt=""> **Who it is for.** Anyone curious about the work 👁️‍🗨️
 3. <img src="assets/icons/footprints.svg" width="16" height="16" alt=""> **Do this first.** Open [the portfolio and resume](https://drasticstatic.github.io), or read on for what is live:
+4. <img src="assets/icons/map-pin.svg" width="16" height="16" alt=""> **Where to find me.** At the homes' gatherings, all on [one calendar](https://drasticstatic.github.io/calendar/) 📅 · on the links above · and for a home of your own, the last card on the portfolio: *Want to be the next home?*
 
 ---
 <div align="center">
@@ -82,7 +83,7 @@ with real-time contribution telemetry
 </tr>
 <tr>
 <td width="52" align="center" valign="top"><img src="assets/homes/the-holy-earth-foundation.png" width="28" height="28" alt=""></td>
-<td valign="top"><strong><a href="https://theholyearthfoundation.github.io/">The Holy Earth Foundation</a></strong> — <em>“I am one Self, united with my Creator”</em>: Plants &amp; Miracles, bridging A Course in Miracles with plant medicine traditions<br><sub>🧪 the-holy-earth-foundation-lab · 🏕️&nbsp;<a href="https://retreats.iamoneself.com">Retreats.IAmOneSelf</a> · 🧑‍🎨&nbsp;<a href="https://david.iamoneself.com">David Amaringo</a> — Neo-Amazónico visionary artist &amp; ChaiconiBari teacher · 🚧&nbsp;😇&nbsp;<a href="https://drasticstatic.github.io/iamoneself-public-preview/">IAmOneSelf</a> — retreat learning portal, <em>Wix -+&gt; Next.js</em> · 🚧&nbsp;🔍&nbsp;<a href="https://drasticstatic.github.io/iamoneself-public-preview/404">Static Search Engine</a> · 🚧&nbsp;🎨&nbsp;<a href="https://drasticstatic.github.io/david-amaringo-public-preview/">David Amaringo preview</a></sub></td>
+<td valign="top"><strong><a href="https://theholyearthfoundation.github.io/">The Holy Earth Foundation</a></strong> — <em>“I am one Self, united with my Creator”</em>: Plants &amp; Miracles, bridging A Course in Miracles with plant medicine traditions<br><sub>🧪 the-holy-earth-foundation-lab · 🏕️&nbsp;<a href="https://retreats.iamoneself.com">Retreats.IAmOneSelf</a> · 🧑‍🎨&nbsp;<a href="https://david.iamoneself.com">David Amaringo</a> — Neo-Amazónico visionary artist &amp; ChaiconiBari teacher · 🚧&nbsp;😇&nbsp;<a href="https://drasticstatic.github.io/iamoneself-public-preview/">IAmOneSelf</a> — retreat learning portal, <em>Wix -+&gt; Next.js</em> · 🚧&nbsp;Featuring: 🔍&nbsp;<a href="https://drasticstatic.github.io/iamoneself-public-preview/404">Static Search Engine</a> ← <a href="https://github.com/CloudCannon/pagefind"><img src="https://img.shields.io/badge/powered%20by-PageFind-76b900" alt="powered by PageFind"></a> + global, agentic, guided FAQ deep-link search, intake collection, and admin · 🚧&nbsp;🎨&nbsp;<a href="https://drasticstatic.github.io/david-amaringo-public-preview/">David Amaringo preview</a></sub></td>
 </tr>
 <tr>
 <td width="52" align="center" valign="top"><img src="assets/homes/market-athlete.svg" width="28" height="28" alt=""></td>
@@ -118,9 +119,11 @@ with real-time contribution telemetry
 </tr>
 <tr>
 <td width="52" align="center" valign="top"><img src="assets/homes/wilsons-lawn.svg" width="28" height="28" alt=""></td>
-<td valign="top"><strong><a href="https://wilsonslawnmaintenance.github.io/">Wilson's Lawn Maintenance</a></strong> — how to reach the business, a check-in for the crew, and what your lawn needs this month<br><sub>🧪 wilson-lawn-ai-assist-lab · 🚧&nbsp;🌿&nbsp;<a href="https://drasticstatic.github.io/wilson-lawn-ai-assist-public/">Wilson Lawn AI</a> — AI-powered, voice-enabled RAG lawn care assistant, <em>Vite, shadcn/ui &amp; ElevenLabs</em> · ⏫&nbsp;<a href="https://app.gohighlevel.com/v2/preview/4eNJavgKGMm6OpZoVw7k">GoHighLevel <em>Concept</em></a></sub></td>
+<td valign="top"><strong><a href="https://wilsonslawnmaintenance.github.io/">Wilson's Lawn Maintenance</a></strong> — how to reach the business, a check-in for the crew, and what your lawn needs this month<br><sub>🧪 wilson-lawn-ai-assist-lab · 🚧&nbsp;🌿&nbsp;<a href="https://drasticstatic.github.io/wilson-lawn-ai-assist-public/">Wilson Lawn AI</a> — AI-powered, voice-enabled RAG lawn care assistant, <em>Vite, shadcn/ui &amp; ElevenLabs</em> · Original idea: ⏫&nbsp;<a href="https://app.gohighlevel.com/v2/preview/4eNJavgKGMm6OpZoVw7k">GoHighLevel - <em>Concept</em></a> ← [preview] &nbsp;<strong>+</strong>&nbsp; Migration: 💖&nbsp;<a href="https://preview--wilson-lawn-ai-assist.lovable.app/">Loveable - <em>Rendition</em></a> ← [preview]</sub></td>
 </tr>
 </table>
+
+🚪 **Doors set aside** — nothing is behind them yet, and each is its owner's to open or to refuse: **[Courtney Rose](https://github.com/Courtney-McClure)** · **[Eric Osborne](https://github.com/Eric-Osborne)** · **[Vector Core Holdings](https://github.com/vectorcoreholdings)**
 
 🧑‍🔬 **Development Sandboxes** 👷 companion experiments:
 - 🫴🏼 **[DPNelson](https://github.com/drasticstatic/dpnelson-public-preview)** — Douglas Nelson's IFS (Internal Family Systems) coaching practice<sub> · <em>Wordpress -+> Vite</em> · 🧪 dpnelson-lab</sub>
