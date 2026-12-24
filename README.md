@@ -123,11 +123,28 @@ with real-time contribution telemetry
 </tr>
 </table>
 
-🚪 **Doors set aside** — nothing is behind them yet, and each is its owner's to open or to refuse: **[Courtney Rose](https://github.com/Courtney-McClure)** · **[Eric Osborne](https://github.com/Eric-Osborne)** · **[Vector Core Holdings](https://github.com/vectorcoreholdings)**
+🤝 **Beside three people's own sites** — unofficial, set up by a friend, building in progress. Each person's own site comes first, and nothing here speaks for them. One word from any of them changes it, hands it over or takes it down:
+
+<table>
+<tr>
+<td width="52" align="center" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/drasticstatic/drasticstatic/main/assets/homes/courtney-rose-placeholder-on-dark.svg"><img src="https://raw.githubusercontent.com/drasticstatic/drasticstatic/main/assets/homes/courtney-rose-placeholder-on-light.svg" width="28" height="28" alt=""></picture></td>
+<td valign="top"><strong><a href="https://myarchitectera.com/">Courtney Rose</a></strong> — My Architect Era, for leaders of people-centered businesses: <em>“Hand the robot work to AI.”</em> The link is Courtney Rose's own site.<br><sub>🚧&nbsp;<a href="https://github.com/Courtney-McClure">A home on GitHub</a>, <strong>unofficial</strong>: set up by a friend before Courtney Rose was asked, building in progress, and Courtney Rose's to open or to refuse · 🧪 Courtney-McClure-lab</sub></td>
+</tr>
+<tr>
+<td width="52" align="center" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/drasticstatic/drasticstatic/main/assets/homes/eric-osborne-placeholder-on-dark.svg"><img src="https://raw.githubusercontent.com/drasticstatic/drasticstatic/main/assets/homes/eric-osborne-placeholder-on-light.svg" width="28" height="28" alt=""></picture></td>
+<td valign="top"><strong><a href="https://ericsosborne.com/">Eric Osborne</a></strong> — one-on-one mentorship, a book, speaking and a journal: <em>“Still not your guru.”</em> The link is Eric Osborne's own site.<br><sub>🚧&nbsp;<a href="https://github.com/Eric-Osborne">A home on GitHub</a>, <strong>unofficial</strong>: set up by a friend before Eric Osborne was asked, building in progress, and Eric Osborne's to open or to refuse · 🧪 Eric-Osborne-lab</sub></td>
+</tr>
+<tr>
+<td width="52" align="center" valign="top"><img src="assets/homes/douglas-p-nelson-drawing.svg" width="28" height="28" alt=""></td>
+<td valign="top"><strong><a href="https://dpnelson.com/">Douglas P Nelson</a></strong> — IFS (Internal Family Systems) coaching: <em>“Become Who You Are.”</em> The link is Douglas's own site.<br><sub>🚧&nbsp;🫴🏼&nbsp;<a href="https://drasticstatic.github.io/dpnelson-public-preview/">A preview</a>, <strong>unofficial</strong>: a tribute to a friend, building in progress, <em>Wordpress -+&gt; Vite</em> · <a href="https://github.com/drasticstatic/dpnelson-public-preview">its repository</a> · 🧪 dpnelson-lab</sub></td>
+</tr>
+</table>
+
+<sub>The small pictures in this table are drawings by the lab, not anyone's logo.</sub>
 
 🧑‍🔬 **Development Sandboxes** 👷 companion experiments:
-- 🫴🏼 **[DPNelson](https://github.com/drasticstatic/dpnelson-public-preview)** — Douglas Nelson's IFS (Internal Family Systems) coaching practice<sub> · <em>Wordpress -+> Vite</em> · 🧪 dpnelson-lab</sub>
 - ⚙️ **CADCAM-lab** — contract design and machining work
+- <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/drasticstatic/drasticstatic/main/assets/homes/vector-core-holdings-placeholder-on-dark.svg"><img src="https://raw.githubusercontent.com/drasticstatic/drasticstatic/main/assets/homes/vector-core-holdings-placeholder-on-light.svg" width="18" height="18" alt=""></picture> **[Vector Core Holdings](https://github.com/vectorcoreholdings)** — a company's own organisation, with no public repositories; a front page is building in progress, and is the company's to open or to refuse<br><sub>open to look at: <a href="https://spotlight-local.xyz/">Spotlight Local</a>, a demo site made by the company's founder · 🧪 vectorcoreholdings-lab</sub>
 
 🤖 **Agent Workflows** — autonomous modular system orchestration bridging LLM reasoning with production-level execution:
   - 💼 **[Claude *Skills*](https://drasticstatic.github.io/trading-assistant-public-preview/setup/create-skill.marp.html)** — 🧱 **[Augment *Architecture*](https://drasticstatic.github.io/trading-assistant-public-preview/setup/AugmentArchitecture.html)** — 👽 **ElizaOS**
