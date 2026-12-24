@@ -18,7 +18,7 @@
 &nbsp;
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0yMC40NDcgMjAuNDUyaC0zLjU1NHYtNS41NjljMC0xLjMyOC0uMDI3LTMuMDM3LTEuODUyLTMuMDM3LTEuODUzIDAtMi4xMzYgMS40NDUtMi4xMzYgMi45Mzl2NS42NjdIOS4zNTFWOWgzLjQxNHYxLjU2MWguMDQ2Yy40NzctLjkgMS42MzctMS44NSAzLjM3LTEuODUgMy42MDEgMCA0LjI2NyAyLjM3IDQuMjY3IDUuNDU1djYuMjg2ek01LjMzNyA3LjQzM2EyLjA2MiAyLjA2MiAwIDAgMS0yLjA2My0yLjA2NSAyLjA2NCAyLjA2NCAwIDEgMSAyLjA2MyAyLjA2NXptMS43ODIgMTMuMDE5SDMuNTU1VjloMy41NjR2MTEuNDUyek0yMi4yMjUgMEgxLjc3MUMuNzkyIDAgMCAuNzc0IDAgMS43Mjl2MjAuNTQyQzAgMjMuMjI3Ljc5MiAyNCAxLjc3MSAyNGgyMC40NTFDMjMuMiAyNCAyNCAyMy4yMjcgMjQgMjIuMjcxVjEuNzI5QzI0IC43NzQgMjMuMiAwIDIyLjIyMiAwaC4wMDN6Ii8+PC9zdmc+)](https://www.linkedin.com/in/christopherwilsonmrt/)
 &nbsp;
-[![Calendly](https://img.shields.io/badge/Calendly-006BFF?style=flat&logo=calendly&logoColor=white)](#)
+[![Calendly](https://img.shields.io/badge/Calendly-006BFF?style=flat&logo=calendly&logoColor=white)](https://calendly.com/drasticstatic)
 &nbsp;
 [![X](https://img.shields.io/badge/X-000000?style=flat&logo=x&logoColor=white)](https://x.com/drasticstatic1)
 &nbsp;
@@ -34,7 +34,7 @@
 1. <img src="assets/icons/user-round.svg" width="16" height="16" alt=""> **What this is.** Christopher Stephen Wilson's public GitHub profile 🫆
 2. <img src="assets/icons/users-round.svg" width="16" height="16" alt=""> **Who it is for.** Anyone curious about the work 👁️‍🗨️
 3. <img src="assets/icons/footprints.svg" width="16" height="16" alt=""> **Do this first.** Open [the portfolio and resume](https://drasticstatic.github.io), or read on for what is live:
-4. <img src="assets/icons/map-pin.svg" width="16" height="16" alt=""> **Where to find me.** At the homes' gatherings, all on [one calendar](https://drasticstatic.github.io/calendar/) 📅 · on the links above · and for a home of your own, the last card on the portfolio: *Want to be the next home?*
+4. <img src="assets/icons/map-pin.svg" width="16" height="16" alt=""> **Where to find me.** At the homes' gatherings, all on [one calendar](https://drasticstatic.github.io/calendar/) 📅 · on the links above · on [Claude, the pages I have made public](https://claude.ai/u/drasticstatic) · and for a home of your own, the last card on the portfolio: *Want to be the next home?*
 
 ---
 <div align="center">
