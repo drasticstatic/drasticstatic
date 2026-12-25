@@ -30,7 +30,7 @@ that matches the reader's GitHub theme.
 | Taylor'd Wraps | `taylord-wraps.svg` | `taylordwraps/taylordwraps.github.io` · `assets/favicon.svg` (the site's own browser-tab mark; the logo in `brand-assets` is a script wordmark that cannot be read at 20 px) | `ad24d39` | 2026-12-20 |
 | Wilson's Lawn Maintenance | `wilsons-lawn.svg` | `WILSONSLAWNMAINTENANCE/wilsonslawnmaintenance.github.io` · `assets/favicon.svg` (the site's own browser-tab mark; the crest in `brand-assets` carries lettering that cannot be read at 20 px) | `e187006` | 2026-12-20 |
 
-## Four drawings that are nobody's logo
+## Drawings that are nobody's logo
 
 Two people's homes and one company's are not open yet, and one friend's preview has no home of its own. Their small pictures are
 drawings made by the lab. None is the person's or the company's logo, none was approved by them, and no
@@ -42,6 +42,14 @@ names stays with them.
 | Courtney Rose | `courtney-rose-placeholder-on-light.svg`, `courtney-rose-placeholder-on-dark.svg` | `Courtney-McClure/brand-assets` (not on GitHub yet) · `logo/clear/open-ring-placeholder-on-light.svg`, `-on-dark.svg` | `555e0c4` | 2026-12-24 |
 | Eric Osborne | `eric-osborne-placeholder-on-light.svg`, `eric-osborne-placeholder-on-dark.svg` | `Eric-Osborne/brand-assets` (not on GitHub yet) · `logo/clear/facing-pages-placeholder-on-light.svg`, `-on-dark.svg` | `b91c011` | 2026-12-24 |
 | Vector Core Holdings | `vector-core-holdings-placeholder-on-light.svg`, `vector-core-holdings-placeholder-on-dark.svg` | `vectorcoreholdings/brand-assets` (not on GitHub yet) · `logo/clear/field-placeholder-on-light.svg`, `-on-dark.svg` | `fc9a2fe` | 2026-12-24 |
-| Douglas P Nelson | `douglas-p-nelson-drawing.svg` | the lab's own drawing, in the olive and the soft stone shape of <https://dpnelson.com/>. The site's own mark is not copied here | `03de321` (the lab, private) | 2026-12-24 |
+| Douglas P Nelson | `douglas-p-nelson-initials.svg` | the lab's own drawing (`keys-page/icons/dpnelson/initials-tab.svg`): the letters d, p and n in a guitar pick, in the three colours of <https://dpnelson.com/>, turned about so it does not pass for the site's own mark. That mark is not copied here | `878288e` (the lab, private) | 2026-12-24 |
+| Douglas P Nelson, second drawing | `douglas-p-nelson-drawing.svg` (kept; the README no longer shows it) | the lab's own drawing: a path on an olive pick | `03de321` (the lab, private) | 2026-12-24 |
+
+## Two icons for the desk's own things
+
+| Beside | File here | Copied from | Commit | Copied |
+| --- | --- | --- | --- | --- |
+| CADCAM-lab | `cadcam-lab.svg` | the lab's own drawing (`keys-page/icons/cadcam-lab/icon.svg`): one hexagonal part, half drawn and half cut | `878288e` (the lab, private) | 2026-12-24 |
+| Runbook Tray | `runbook-tray.svg` | the lab's own drawing (`keys-page/icons/runbook-tray/icon.svg`): a stethoscope, in the colours of <https://drasticstatic.github.io/runbook-tray-public/> | `878288e` (the lab, private) | 2026-12-24 |
 
 To swap a mark: copy the home's newer file over the one here, keep the name, and update its row.
