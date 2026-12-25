@@ -1,8 +1,8 @@
 # Where each home's mark comes from
 
 These small marks sit beside each home's name under "Homes on GitHub" in this profile's `README.md`, shown at
-28 px. Each is a web-size copy of a file that home already ships in its own public repository; none was redrawn
-or recoloured here. **All rights stay with each home.** They are outside this repository's licence: to use one
+28 px. Each mark in the first table is a web-size copy of a file that home already ships in its own public repository;
+none was redrawn or recoloured here. The second table, further down, lists drawings that are nobody's logo. **All rights stay with each home.** They are outside this repository's licence: to use one
 anywhere else, ask that home.
 
 Where a home ships one version for light pages and one for dark pages, both are copied and the README picks the one
@@ -29,5 +29,19 @@ that matches the reader's GitHub theme.
 | The Entheos Project | `the-entheos-project.svg` | `theentheosproject/brand-assets` · `logo/the-entheos-project-favicon.svg` (the browser-tab mark of its own site, <https://theentheosproject.com/>) | `1b59c59` | 2026-12-23 |
 | Taylor'd Wraps | `taylord-wraps.svg` | `taylordwraps/taylordwraps.github.io` · `assets/favicon.svg` (the site's own browser-tab mark; the logo in `brand-assets` is a script wordmark that cannot be read at 20 px) | `ad24d39` | 2026-12-20 |
 | Wilson's Lawn Maintenance | `wilsons-lawn.svg` | `WILSONSLAWNMAINTENANCE/wilsonslawnmaintenance.github.io` · `assets/favicon.svg` (the site's own browser-tab mark; the crest in `brand-assets` carries lettering that cannot be read at 20 px) | `e187006` | 2026-12-20 |
+
+## Four drawings that are nobody's logo
+
+Two people's homes and one company's are not open yet, and one friend's preview has no home of its own. Their small pictures are
+drawings made by the lab. None is the person's or the company's logo, none was approved by them, and no
+photograph is used. Each comes off, or is replaced, on one word from the person it stands beside. Any right in the
+names stays with them.
+
+| Beside | File here | Copied from | Commit | Copied |
+| --- | --- | --- | --- | --- |
+| Courtney Rose | `courtney-rose-placeholder-on-light.svg`, `courtney-rose-placeholder-on-dark.svg` | `Courtney-McClure/brand-assets` (not on GitHub yet) · `logo/clear/open-ring-placeholder-on-light.svg`, `-on-dark.svg` | `555e0c4` | 2026-12-24 |
+| Eric Osborne | `eric-osborne-placeholder-on-light.svg`, `eric-osborne-placeholder-on-dark.svg` | `Eric-Osborne/brand-assets` (not on GitHub yet) · `logo/clear/facing-pages-placeholder-on-light.svg`, `-on-dark.svg` | `b91c011` | 2026-12-24 |
+| Vector Core Holdings | `vector-core-holdings-placeholder-on-light.svg`, `vector-core-holdings-placeholder-on-dark.svg` | `vectorcoreholdings/brand-assets` (not on GitHub yet) · `logo/clear/field-placeholder-on-light.svg`, `-on-dark.svg` | `fc9a2fe` | 2026-12-24 |
+| Douglas P Nelson | `douglas-p-nelson-drawing.svg` | the lab's own drawing, in the olive and the soft stone shape of <https://dpnelson.com/>. The site's own mark is not copied here | `03de321` (the lab, private) | 2026-12-24 |
 
 To swap a mark: copy the home's newer file over the one here, keep the name, and update its row.
