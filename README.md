@@ -135,7 +135,7 @@ with real-time contribution telemetry
 <td valign="top"><strong><a href="https://ericsosborne.com/">Eric Osborne</a></strong> — one-on-one mentorship, a book, speaking and a journal: <em>“Still not your guru.”</em> The link is Eric Osborne's own site.<br><sub>🚧&nbsp;<a href="https://github.com/Eric-Osborne">A home on GitHub</a>, <strong>unofficial</strong>: set up by a friend before Eric Osborne was asked, building in progress, and Eric Osborne's to open or to refuse · 🧪 Eric-Osborne-lab</sub></td>
 </tr>
 <tr>
-<td width="52" align="center" valign="top"><img src="assets/homes/douglas-p-nelson-drawing.svg" width="28" height="28" alt=""></td>
+<td width="52" align="center" valign="top"><img src="assets/homes/douglas-p-nelson-initials.svg" width="28" height="28" alt=""></td>
 <td valign="top"><strong><a href="https://dpnelson.com/">Douglas P Nelson</a></strong> — IFS (Internal Family Systems) coaching: <em>“Become Who You Are.”</em> The link is Douglas's own site.<br><sub>🚧&nbsp;🫴🏼&nbsp;<a href="https://drasticstatic.github.io/dpnelson-public-preview/">A preview</a>, <strong>unofficial</strong>: a tribute to a friend, building in progress, <em>Wordpress -+&gt; Vite</em> · <a href="https://github.com/drasticstatic/dpnelson-public-preview">its repository</a> · 🧪 dpnelson-lab</sub></td>
 </tr>
 </table>
@@ -143,8 +143,26 @@ with real-time contribution telemetry
 <sub>The small pictures in this table are drawings by the lab, not anyone's logo.</sub>
 
 🧑‍🔬 **Development Sandboxes** 👷 companion experiments:
-- ⚙️ **CADCAM-lab** — contract design and machining work
-- <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/drasticstatic/drasticstatic/main/assets/homes/vector-core-holdings-placeholder-on-dark.svg"><img src="https://raw.githubusercontent.com/drasticstatic/drasticstatic/main/assets/homes/vector-core-holdings-placeholder-on-light.svg" width="18" height="18" alt=""></picture> **[Vector Core Holdings](https://github.com/vectorcoreholdings)** — a company's own organisation, with no public repositories; a front page is building in progress, and is the company's to open or to refuse<br><sub>open to look at: <a href="https://spotlight-local.xyz/">Spotlight Local</a>, a demo site made by the company's founder · 🧪 vectorcoreholdings-lab</sub>
+
+<table>
+<tr>
+<td width="52" align="center" valign="top"><img src="assets/homes/cadcam-lab.svg" width="28" height="28" alt=""></td>
+<td valign="top"><strong>CADCAM-lab</strong> — contract design and machining work</td>
+</tr>
+<tr>
+<td width="52" align="center" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/drasticstatic/drasticstatic/main/assets/homes/vector-core-holdings-placeholder-on-dark.svg"><img src="https://raw.githubusercontent.com/drasticstatic/drasticstatic/main/assets/homes/vector-core-holdings-placeholder-on-light.svg" width="28" height="28" alt=""></picture></td>
+<td valign="top"><strong><a href="https://github.com/vectorcoreholdings">Vector Core Holdings</a></strong> — a company's own organisation, with no public repositories; a front page is building in progress, and is the company's to open or to refuse<br><sub>Naji's own web apps, open to look at: 🏘️&nbsp;<a href="https://spotlight-local.xyz/">Spotlight Local</a> — <em>“Your Neighborhood Guide · Local Shops, Food &amp; Events”</em> · 🧠&nbsp;<a href="https://babelforge-preview-13196.web.app/">babelForge</a> — <em>“Topological Neuro-Simulation Platform”</em>, and in its own words “a research-only platform” · 👤&nbsp;<a href="https://nasakib.github.io/">Naji's own portfolio</a> · 🧪 vectorcoreholdings-lab</sub></td>
+</tr>
+</table>
+
+🛠️ **Hardened Utilities** — self-hosted specialized tools & private productivity scripts focused on structural security:
+
+<table>
+<tr>
+<td width="52" align="center" valign="top"><img src="assets/homes/runbook-tray.svg" width="28" height="28" alt=""></td>
+<td valign="top"><strong><a href="https://drasticstatic.github.io/runbook-tray-public/">Runbook Tray</a></strong> — a small item in your Mac's menu bar that shows the checks you choose and keeps your own buttons one click away. No account; nothing sent anywhere.<br><sub>🍃&nbsp;<a href="https://github.com/drasticstatic/runbook-tray-public">The public repository</a></sub></td>
+</tr>
+</table>
 
 🤖 **Agent Workflows** — autonomous modular system orchestration bridging LLM reasoning with production-level execution:
   - 💼 **[Claude *Skills*](https://drasticstatic.github.io/trading-assistant-public-preview/setup/create-skill.marp.html)** — 🧱 **[Augment *Architecture*](https://drasticstatic.github.io/trading-assistant-public-preview/setup/AugmentArchitecture.html)** — 👽 **ElizaOS**
@@ -160,9 +178,6 @@ with real-time contribution telemetry
   - 🪷 **[L.E.X.I.](https://entheocommunity.github.io/ask/)** — answers from Entheo Community's own published words, and every answer shows where it comes from
   - ✨ **S.A.S.H.A.** — *coming soon*
   - 🚪 **A helper for The Entheos Project** — *coming soon*
-
-🛠️ **Hardened Utilities** — self-hosted specialized tools & private productivity scripts focused on structural security:
-  - 🩺 **[Runbook Tray](https://drasticstatic.github.io/runbook-tray-public/)** — a small item in your Mac's menu bar that shows the checks you choose and keeps your own buttons one click away. No account; nothing sent anywhere. <sub>[the public repository](https://github.com/drasticstatic/runbook-tray-public)</sub> 🍃
 
 🌐 **Public Scaffolding** — providing curated educational guides, resources & accessible surfaces for onboarding others:
   - 📋 **[Templates](https://github.com/drasticstatic/my-template)** &nbsp;&nbsp;·&nbsp;&nbsp; 🤔 **[How-To....md](https://github.com/drasticstatic/drasticstatic/)** &nbsp;&nbsp;·&nbsp;&nbsp; 🪬 &nbsp;&nbsp;·&nbsp;&nbsp; **[Dev Recruitment Safeguards](https://drasticstatic.github.io/dev-recruitment-safeguards/)** 🚦
