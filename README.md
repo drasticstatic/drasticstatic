@@ -14,6 +14,10 @@
 &nbsp;
 [![Portfolio & Resume ↗](https://img.shields.io/badge/Portfolio_%26_Resume_%E2%86%97-155724?style=flat&logo=github&logoColor=white)](https://drasticstatic.github.io)
 
+[![Calendar: every home's gatherings, in one view](assets/badges/calendar.svg)](https://drasticstatic.github.io/calendar/)
+&nbsp;
+[![Jump to the homes on GitHub, further down this page](https://img.shields.io/badge/Homes_on_GitHub_%E2%86%93-5B3A8E?style=flat&logo=github&logoColor=white)](#homes-on-github)
+
 [![Gravatar](https://img.shields.io/badge/Gravatar-1E8CBE?style=flat&logo=gravatar&logoColor=white)](https://gravatar.com/christopherdrasticstatic)
 &nbsp;
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0yMC40NDcgMjAuNDUyaC0zLjU1NHYtNS41NjljMC0xLjMyOC0uMDI3LTMuMDM3LTEuODUyLTMuMDM3LTEuODUzIDAtMi4xMzYgMS40NDUtMi4xMzYgMi45Mzl2NS42NjdIOS4zNTFWOWgzLjQxNHYxLjU2MWguMDQ2Yy40NzctLjkgMS42MzctMS44NSAzLjM3LTEuODUgMy42MDEgMCA0LjI2NyAyLjM3IDQuMjY3IDUuNDU1djYuMjg2ek01LjMzNyA3LjQzM2EyLjA2MiAyLjA2MiAwIDAgMS0yLjA2My0yLjA2NSAyLjA2NCAyLjA2NCAwIDEgMSAyLjA2MyAyLjA2NXptMS43ODIgMTMuMDE5SDMuNTU1VjloMy41NjR2MTEuNDUyek0yMi4yMjUgMEgxLjc3MUMuNzkyIDAgMCAuNzc0IDAgMS43Mjl2MjAuNTQyQzAgMjMuMjI3Ljc5MiAyNCAxLjc3MSAyNGgyMC40NTFDMjMuMiAyNCAyNCAyMy4yMjcgMjQgMjIuMjcxVjEuNzI5QzI0IC43NzQgMjMuMiAwIDIyLjIyMiAwaC4wMDN6Ii8+PC9zdmc+)](https://www.linkedin.com/in/christopherwilsonmrt/)
@@ -59,7 +63,7 @@ with real-time contribution telemetry
   - 🖼️ **[NFT Punks](https://drasticstatic.github.io/nft_dappu-punks/)** — ERC721 minting engine with on-chain metadata schemas and IPFS-facilitated gallery rendering
     - <small>**Ethereal Offering <sup>POC</sup> &nbsp; → &nbsp; 🏛️ **[<sub>EO</sub>DAO](https://drasticstatic.github.io/gratitude-token-project_testPublish_2026-01-05/governance)** &nbsp;—&nbsp; 💰 [<sub>EO</sub>Donate](https://drasticstatic.github.io/gratitude-token-project_testPublish_2026-01-05/donate)** &nbsp;**—**&nbsp; 🔄 **[<sub>EO</sub>Swap](https://drasticstatic.github.io/gratitude-token-project_testPublish_2026-01-05/swap)** &nbsp;**—**&nbsp; 🧬 **[<sub>EO</sub>NFT](https://drasticstatic.github.io/gratitude-token-project_testPublish_2026-01-05/cross-breeding)**</small>
 
-🏡 **Homes on GitHub** — 🚪 Front doors for each community looked after, set up as gifts and kept open to the people they serve:
+<a name="homes-on-github"></a>🏡 **Homes on GitHub** — 🚪 Front doors for each community looked after, set up as gifts and kept open to the people they serve:
 + 🧪 **Drasticstatic-Labs** — where each home was explored before it goes public (the labs themselves are private)
 
 <div align="center">
@@ -136,7 +140,7 @@ with real-time contribution telemetry
 </tr>
 <tr>
 <td width="52" align="center" valign="top"><img src="assets/homes/douglas-p-nelson-initials.svg" width="28" height="28" alt=""></td>
-<td valign="top"><strong><a href="https://dpnelson.com/">Douglas P Nelson</a></strong> — IFS (Internal Family Systems) coaching: <em>“Become Who You Are.”</em> The link is Douglas's own site.<br><sub>🚧&nbsp;🫴🏼&nbsp;<a href="https://drasticstatic.github.io/dpnelson-public-preview/">A preview</a>, <strong>unofficial</strong>: a tribute to a friend, building in progress, <em>Wordpress -+&gt; Vite</em> · <a href="https://github.com/drasticstatic/dpnelson-public-preview">its repository</a> · 🧪 dpnelson-lab</sub></td>
+<td valign="top"><strong><a href="https://dpnelson.com/">Douglas P Nelson</a></strong> — IFS (Internal Family Systems) coaching: <em>“Become Who You Are.”</em> The link is Douglas's own site.<br><sub>🧪 dpnelson-lab · 🫴🏼&nbsp;<a href="https://drasticstatic.github.io/dpnelson-public-preview/">A preview</a>, <strong>unofficial</strong>: a tribute to a friend, <em>Wordpress -+&gt; Vite</em> (<a href="https://github.com/drasticstatic/dpnelson-public-preview">its repository</a>) &nbsp;→&nbsp; Migration: 🚧&nbsp;🏡&nbsp;<a href="https://github.com/Douglas-P-Nelson">a home of Douglas's own</a>, set up by a friend: building in progress, not open yet</sub></td>
 </tr>
 </table>
 
