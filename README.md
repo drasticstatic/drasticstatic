@@ -14,9 +14,7 @@
 &nbsp;
 [![Portfolio & Resume ↗](https://img.shields.io/badge/Portfolio_%26_Resume_%E2%86%97-155724?style=flat&logo=github&logoColor=white)](https://drasticstatic.github.io)
 
-[![Calendar: every home's gatherings, in one view](assets/badges/calendar.svg)](https://drasticstatic.github.io/calendar/)
-&nbsp;
-[![Jump to the homes on GitHub, further down this page](https://img.shields.io/badge/Homes_on_GitHub_%E2%86%93-5B3A8E?style=flat&logo=github&logoColor=white)](#homes-on-github)
+[![Jump to the homes on GitHub and their one calendar, further down this page](https://img.shields.io/badge/Homes_on_GitHub_%26_their_calendar_%E2%86%93-5B3A8E?style=flat&logo=github&logoColor=white)](#homes-on-github)
 
 [![Gravatar](https://img.shields.io/badge/Gravatar-1E8CBE?style=flat&logo=gravatar&logoColor=white)](https://gravatar.com/christopherdrasticstatic)
 &nbsp;
@@ -38,7 +36,7 @@
 1. <img src="assets/icons/user-round.svg" width="16" height="16" alt=""> **What this is.** Christopher Stephen Wilson's public GitHub profile 🫆
 2. <img src="assets/icons/users-round.svg" width="16" height="16" alt=""> **Who it is for.** Anyone curious about the work 👁️‍🗨️
 3. <img src="assets/icons/footprints.svg" width="16" height="16" alt=""> **Do this first.** Open [the portfolio and resume](https://drasticstatic.github.io), or read on for what is live:
-4. <img src="assets/icons/map-pin.svg" width="16" height="16" alt=""> **Where to find me.** At the homes' gatherings, all on [one calendar](https://drasticstatic.github.io/calendar/) 📅 · on the links above · on [Claude, the pages I have made public](https://claude.ai/u/drasticstatic) · and for a home of your own, the last card on the portfolio: *Want to be the next home?*
+4. <img src="assets/icons/map-pin.svg" width="16" height="16" alt=""> **Where to find me.** At [the homes' gatherings](#homes-on-github) 📅 · on the links above · on [Claude, the pages I have made public](https://claude.ai/u/drasticstatic) · and for a home of your own, the last card on the portfolio: *Want to be the next home?*
 
 ---
 <div align="center">
